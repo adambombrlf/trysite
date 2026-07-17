@@ -1,3 +1,5 @@
+nieuwe
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,74 +9,6 @@
 
   <!-- External CSS -->
   <link rel="stylesheet" href="assets/css/style.css">
-
-  <!-- AUTO TOUR SCRIPT -->
-  <script>
-    const tourData = {
-      "July 2026": [
-        { date: "02 Jul", city: "Casalbetrame, IT", venue: "La Cueva", notes: "" },
-        { date: "03 Jul", city: "Montpellier, FR", venue: "Secret Place", notes: "" },
-        { date: "04 Jul", city: "Nice, FR", venue: "Le Brassitorium", notes: "" },
-        { date: "06 Jul", city: "Marseille, FR", venue: "Le Cherrydon", notes: "" },
-        { date: "09 Jul", city: "Düsseldorf, DE", venue: "Pitcher", notes: "" },
-        { date: "10 Jul", city: "Ittre, BE", venue: "Zik Zak", notes: "" },
-        { date: "11 Jul", city: "Essen, DE", venue: "Freak Show", notes: "" },
-        { date: "13 Jul", city: "Barberaz, FR", venue: "Le Brin de Zinc", notes: "" },
-        { date: "14 Jul", city: "Lyon, FR", venue: "LDLC Arena", notes: "Supporting Scorpions" },
-        { date: "15 Jul", city: "Paris, FR", venue: "La Dame de Canton", notes: "" },
-        { date: "17 Jul", city: "Paris, FR", venue: "Accor Arena", notes: "Supporting Scorpions" },
-        { date: "18 Jul", city: "Mennecy, FR", venue: "Le Stock", notes: "" },
-        { date: "19 Jul", city: "Cergy, FR", venue: "Le Pacific Rock", notes: "" },
-        { date: "20 Jul", city: "Strasbourg, FR", venue: "Le Zenith", notes: "Supporting Scorpions" },
-        { date: "22 Jul", city: "Darmstadt, DE", venue: "Red Barn", notes: "" },
-        { date: "23 Jul", city: "Nuremberg, DE", venue: "Brown Sugar", notes: "" },
-        { date: "25 Jul", city: "Arnstadt, DE", venue: "Jungfersprung", notes: "" }
-      ],
-      "August 2026": [
-        { date: "06 Aug", city: "Kaunas, LT", venue: "Klub Lemmy", notes: "" },
-        { date: "07 Aug", city: "Klaipeda, LT", venue: "Maluna Loftas", notes: "" },
-        { date: "08 Aug", city: "Liepaja, LV", venue: "Fontaine Palace", notes: "" },
-        { date: "11 Aug", city: "Brno, CZ", venue: "M13", notes: "" },
-        { date: "12 Aug", city: "Vienna, AT", venue: "Chelsea", notes: "" },
-        { date: "13 Aug", city: "Hradec Kralove, CZ", venue: "AC Klub", notes: "" },
-        { date: "14 Aug", city: "Prague, CZ", venue: "Modra Vopice", notes: "" }
-      ]
-    };
-
-    function renderTourData() {
-      const container = document.getElementById("tour-auto");
-      container.innerHTML = "";
-
-      Object.keys(tourData).forEach(month => {
-        const section = document.createElement("div");
-
-        section.innerHTML = `
-          <h3>${month}</h3>
-          <div class="table-wrapper">
-            <table>
-              <thead>
-                <tr><th>Date</th><th>City</th><th>Venue</th><th>Notes</th></tr>
-              </thead>
-              <tbody>
-                ${tourData[month].map(show => `
-                  <tr>
-                    <td>${show.date}</td>
-                    <td>${show.city}</td>
-                    <td>${show.venue}</td>
-                    <td>${show.notes}</td>
-                  </tr>
-                `).join("")}
-              </tbody>
-            </table>
-          </div>
-        `;
-        container.appendChild(section);
-      });
-    }
-
-    document.addEventListener("DOMContentLoaded", renderTourData);
-  </script>
-
 </head>
 
 <body>
@@ -106,44 +40,52 @@
 
 <main>
 
+<!-- HERO -->
 <section class="hero">
   <div class="hero-text">
     <h1>Adam Bomb</h1>
-    <p>Over 40 years of high‑voltage metal, sweat and guitar fire — from <strong>Fatal Attraction</strong> to <strong>LiveDream</strong>, from clubs to arenas with Scorpions. This is the official home of Adam Bomb: tour dates, records, and rock ’n’ roll mayhem</p>
+    <p>Over 40 years of high‑voltage metal, sweat and guitar fire — from <strong>Fatal Attraction</strong> to <strong>LiveDream</strong>, from clubs to arenas with Scorpions. This is the official home of Adam Bomb: tour dates, records, and rock ’n’ roll mayhem.</p>
   </div>
 </section>
 
+<!-- BIO -->
 <section id="bio" class="section">
   <h2>Bio</h2>
+
   <div class="two-col">
     <div>
       <p>Adam Bomb (Adam Brenner) began his career as a teenage guitar prodigy in Seattle, quickly gaining attention for his explosive playing style and flamboyant stage presence. By the age of 16 he was performing with members of TKO and Queensrÿche, before moving to New York City to fully immerse himself in the rock scene.</p>
 
-        <p>Throughout the 1980s he became a cult figure in the glam and hard‑rock underground, collaborating with members of KISS, Aerosmith, Black ’n Blue, and even John Paul Jones of Led Zeppelin. His debut album <strong>Fatal Attraction</strong> became a fan‑favorite, followed by a long string of releases that showcased his mix of glam, punk attitude, and high‑energy guitar theatrics.</p>
-      </div>
+      <p>Throughout the 1980s he became a cult figure in the glam and hard‑rock underground, collaborating with members of KISS, Aerosmith, Black ’n Blue, and even John Paul Jones of Led Zeppelin. His debut album <strong>Fatal Attraction</strong> became a fan‑favorite, followed by a long string of releases that showcased his mix of glam, punk attitude, and high‑energy guitar theatrics.</p>
+    </div>
 
-      <div>
-        <p>Over the decades Adam Bomb toured relentlessly across Europe, the United States, and UK, often armed with his signature pyrotechnic guitar show. His discography spans glam metal, raw rock ’n’ roll, acoustic sessions, and live albums that capture the chaos and electricity of his performances.</p>
+    <div>
+      <p>Over the decades Adam Bomb toured relentlessly across Europe, the United States, and UK, often armed with his signature pyrotechnic guitar show. His discography spans glam metal, raw rock ’n’ roll, acoustic sessions, and live albums that capture the chaos and electricity of his performances.</p>
 
-        <p>In 2026 he returns to Europe with the <strong>Bang Up Summer Tour</strong>, including special guest appearances supporting <strong>Scorpions</strong> in France. Still loud, still wild, still on fire — Adam Bomb remains one of rock’s most unstoppable forces.</p>
+      <p>In 2026 he returns to Europe with the <strong>Bang Up Summer Tour</strong>, including special guest appearances supporting <strong>Scorpions</strong> in France. Still loud, still wild, still on fire — Adam Bomb remains one of rock’s most unstoppable forces.</p>
     </div>
   </div>
 </section>
 
+<!-- BAND -->
 <section id="band" class="section">
   <h2>The Band</h2>
+
   <div class="band-photo">
     <img src="assets/img/band/adam-the-band.png" alt="Adam Bomb Band">
   </div>
+
   <p class="note center">Adam Bomb – Paul Del Bello – Kid Leo</p>
 </section>
 
+<!-- TOUR -->
 <section id="tour" class="section">
   <h2>Tour dates</h2>
   <div id="tour-auto"></div>
   <p class="note">All dates subject to change – check local listings and venue sites.</p>
 </section>
 
+<!-- MUSIC -->
 <section id="music" class="section">
   <h2>Music & Discography</h2>
 
@@ -231,6 +173,7 @@
   </div>
 </section>
 
+<!-- CONTACT -->
 <section id="contact" class="section">
   <h2>Contact & links</h2>
   <ul class="contact-list">
@@ -244,6 +187,8 @@
 </footer>
 
 </main>
+
+<!-- ⭐ AUTO TOUR SCRIPT — CORRECT PLAATS (WERKT OP GITHUB PAGES) -->
 <script>
   const tourData = {
     "July 2026": [
